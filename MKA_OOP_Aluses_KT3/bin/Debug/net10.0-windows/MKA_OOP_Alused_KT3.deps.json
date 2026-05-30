@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MKA_OOP_Alused_KT3/1.0.0": {
+        "runtime": {
+          "MKA_OOP_Alused_KT3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MKA_OOP_Alused_KT3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
